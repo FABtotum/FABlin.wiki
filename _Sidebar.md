@@ -1,3 +1,4 @@
 
 ##### [[Add-ons]]
-6. [[Printing head PRO]]
+4. [[Laser Head]]
+6. [[Printing Head PRO]]
