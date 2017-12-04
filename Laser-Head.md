@@ -9,7 +9,7 @@ IO
 
 |  #  | FABlin pin     | func |  dir   | HDB pin     | Application       |
 | --: |--------------- | ---- | :----: | ----------- | ----------------- |
-|  10 | `HEATER_0_PIN` | GPIO | &rArr; | *HEAT +*    | **Power supply**  |
-|  11 | `SERVO0_PIN`   | PWM  | &rarr; | *SERVO PWM* | **Laser intensity** |
-|  13 | `TEMP_0_PIN`   | ADC  | &larr; | *THERM +*   | **Temp. measure** |
+| `10` | `HEATER_0_PIN` | GPIO | &rArr; | *HEAT +*    | **Power supply**  |
+| `11` | `SERVO0_PIN`   | PWM  | &rarr; | *SERVO PWM* | **Laser intensity** |
+| `13` | `TEMP_0_PIN`   | ADC  | &larr; | *THERM +*   | **Temp. measure** |
 
