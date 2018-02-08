@@ -4,16 +4,16 @@ Hardware
 I/O
 ---
 
-|  #  | FABlin name   | Func | dir.   | HDB name  | Application   |
+|  #  | FABlin pin   | Func | dir.   | HDB pin  | Application   |
 | --: | ------------- | ---- | :----: | --------- | ------------- |
-|  21 | E2_STEP_PIN   | GPIO | &rArr; | I2C SCL   | Feeder step   |
-|  20 | E2_DIR_PIN    | GPIO | &rArr; | I2C SDA   | Feeder dir    |
-|  23 | E2_ENABLE_PIN | GPIO | &rArr; | SERVO +5v | Feeder enable |
-|  11 | SERV0_PIN     | GPIO | &rArr; | SERVO PWM | Debug LED     |
-|  10 | HEATER_0_PIN  | PWM  | &rArr; | HEAT +    | Hot-end heater|
-|  13 | TEMP_0_PIN    | ADC  | &lArr; | THERM +   | Hot-end temp. sense |
-|   9 | FAN_PIN       | PWM  | &rArr; | BLOWER +  | Blower        |
-|  41 | MILL_MOTOR_ON_PIN | GPIO | &rArr; | 24VDC ++ | Power      |
+|`  9`|`FAN_PIN      `| PWM  | &rArr; |_BLOWER +_ | Blower        |
+|` 10`|`HEATER_0_PIN `| PWM  | &rArr; |_HEAT +_   | Hot-end heater|
+|` 11`|`SERV0_PIN    `| GPIO | &rarr; |_SERVO PWM_| Debug LED     |
+|` 13`|`TEMP_0_PIN   `| ADC  | &larr; |_THERM +_  | Hot-end temp. sense |
+|` 20`|`E2_DIR_PIN   `| GPIO | &rarr; |_I2C SDA_  | Feeder dir    |
+|` 21`|`E2_STEP_PIN  `| GPIO | &rarr; |_I2C SCL_  | Feeder step   |
+|` 23`|`E2_ENABLE_PIN`| GPIO | &rarr; |_SERVO +5v_| Feeder enable |
+|` 41`|`MILL_MOTOR_ON_PIN`| GPIO | &rArr; |_24VDC ++_| Power      |
 
 
 Firmware
