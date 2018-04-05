@@ -3,7 +3,7 @@ FABlin implements a superset of what Marlin 1.0.x support, as showed in the _Mar
 FABlin tries to adhere to de facto standards or already documented implementations when adding new functionality. This not only increase interoperability but most of all lowers friction for users or developers having experience of other firmware when diving into FABlin.
 
 Marlin 1.0.x
----
+------------
 ```
 // G1  - Coordinated Movement X Y Z E
 // G2  - CW ARC
@@ -110,13 +110,13 @@ Marlin 1.0.x
 ```
 
 Marlin 1.1.x
----
+------------
 ```
 // M155 - Auto-report temperatures with interval of S<seconds>. (Requires AUTO_REPORT_TEMPERATURES)
 ```
 
-RepRap Commands
----
+Other Commands
+--------------
 ```
 // M3 S[RPM] SPINDLE ON - Clockwise
 // M4 S[RPM] SPINDLE ON - CounterClockwise
@@ -127,8 +127,8 @@ RepRap Commands
 // M575 [P<port number>] R<rx address> T<tx address> [B<baud rate>] [S<option mask>] - Set communication port parameters
 ```
 
-Custom
----
+Proprietary Commands
+--------------------
 ```
 // M60 S<0-255> - Set laser level immediately
 // M61 S<0-255> - Finish moves and set laser level
