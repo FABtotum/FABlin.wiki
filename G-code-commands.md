@@ -126,6 +126,8 @@ Other Commands
 // M564 [X<max_x>] [Y<max_y>] [Z<max_z>] S<0,1> - Restrict axes movements to the set limits.
 // M575 [P<port number>] R<rx address> T<tx address> [B<baud rate>] [S<option mask>] - Set communication port parameters
 ```
+// M998 - Restart after being killed
+
 
 Proprietary Commands
 --------------------
@@ -133,10 +135,6 @@ Proprietary Commands
 // M60 S<0-255> - Set laser level immediately
 // M61 S<0-255> - Finish moves and set laser level
 // M62 - Turn off laser
-
-// M450 S<1-3> - Query or change working mode
-
-// M563 [Pn [D<0-2>] [S<0,1>]] - Edit tool definition or query defined tools
 
 // M700 S<0-255> - Laser Power Control
 // M701 S<0-255> - Ambient Light, Set Red
@@ -220,6 +218,4 @@ Proprietary Commands
 
 // M852 - Set laser's M60 inactivity shutdown timer with parameter S<seconds>. To disable set zero (default)
 
-// M998 - Restart after being killed
-// M999 - Restart after being stopped
 ```
