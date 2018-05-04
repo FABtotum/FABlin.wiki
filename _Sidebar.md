@@ -1,4 +1,4 @@
-##### Working modes
+##### [[Working modes]]
 0. [[Hybrid Working Mode]]
 1. [[FFF Working Mode]]
 2. [[Laser Working Mode]]
