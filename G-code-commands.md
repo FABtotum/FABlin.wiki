@@ -144,6 +144,7 @@ Proprietary Commands
 
 | Command | Description | Notes |
 | ------- | ----------- | ----- |
+|`G38    `| Probe with external probe |   |
 |`M60 S<0-255>`| [Set laser power immediately](http://fabtotum.github.io/FABlin/#File:Marlin_main.cpp:M60) |   |
 |`M61 S<0-255>`| [Finish moves and set laser power](http://fabtotum.github.io/FABlin/#File:Marlin_main.cpp:M61) |   |
 |`M62     `| [Turn off laser](http://fabtotum.github.io/FABlin/#File:Marlin_main.cpp:M62) |   |
@@ -181,6 +182,7 @@ Proprietary Commands
 |`M743`| read SECURE_SWITCH sensor |   |
 |`M744`| read HOT_BED placed in place |   |
 |`M745`| read Head placed in place |   |
+|`M746 S<0,1,2>`| Enable external probe | 0=disabled, 1=secure_sw, 2=i2c_scl |
 |`M747 [X<0-3>] [Y<0-3>] [Z<0-3>]`| Assign endstop logic levels |   |
 |`M750`| read PRESSURE sensor (ANALOG 0-1023) |   |
 |`M751`| read voltage monitor 24VDC input supply (ANALOG V) |   |
